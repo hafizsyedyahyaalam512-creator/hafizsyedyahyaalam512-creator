@@ -51,7 +51,7 @@ flowchart LR
 ## GitHub Stats
 
 <p align="center">
-   <img src="https://github-readme-stats.vercel.app/api?username=hafizsyedyahyaalam512-creator&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&hide=contribs" alt="GitHub Stats" />
+   <img src="https://github-readme-stats.vercel.app/api?username=hafizsyedyahyaalam512-creator&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
 ## Contact
